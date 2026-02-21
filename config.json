@@ -1,0 +1,71 @@
+{
+  "site": {
+    "title": "AI Mental Health Watch",
+    "description": "News aggregator for AI developments in mental health and therapy",
+    "baseUrl": "https://yourusername.github.io/ai-mental-health-news"
+  },
+  "keywords": {
+    "include": [
+      "mental health", "therapy", "therapist", "psychiatry", "psychologist",
+      "depression", "anxiety", "PTSD", "trauma", "counseling", "counselor",
+      "CBT", "cognitive behavioral", "DBT", "dialectical behavior",
+      "chatbot", "conversational AI", "LLM", "large language model",
+      "emotional support", "wellness", "mindfulness", "meditation app",
+      "digital therapeutics", "telehealth", "teletherapy",
+      "suicide prevention", "crisis intervention", "mental wellness",
+      "psychological", "behavioral health", "psychotherapy"
+    ],
+    "exclude": [
+      "stock market", "cryptocurrency", "gaming", "entertainment"
+    ]
+  },
+  "sources": {
+    "arxiv": {
+      "enabled": true,
+      "categories": ["cs.AI", "cs.CL", "cs.HC"],
+      "maxResults": 50
+    },
+    "pubmed": {
+      "enabled": true,
+      "searchTerms": ["artificial intelligence mental health", "machine learning psychiatry", "chatbot therapy"],
+      "maxResults": 30
+    },
+    "hackernews": {
+      "enabled": true,
+      "minScore": 10
+    },
+    "rss": {
+      "enabled": true,
+      "feeds": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/tag/artificial-intelligence/feed/"
+        },
+        {
+          "name": "VentureBeat AI",
+          "url": "https://venturebeat.com/category/ai/feed/"
+        },
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/feed/"
+        },
+        {
+          "name": "Psychology Today",
+          "url": "https://www.psychologytoday.com/intl/front/feed"
+        },
+        {
+          "name": "NIMH News",
+          "url": "https://www.nimh.nih.gov/news/rss-feeds"
+        }
+      ]
+    }
+  },
+  "openai": {
+    "model": "gpt-4o-mini",
+    "maxTokens": 100
+  },
+  "output": {
+    "maxArticles": 50,
+    "groupByTopic": true
+  }
+}

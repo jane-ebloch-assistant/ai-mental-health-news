@@ -1,0 +1,447 @@
+[
+  {
+    "title": "Rememo: A Research-through-Design Inquiry Towards an AI-in-the-loop Therapist's Tool for Dementia Reminiscence",
+    "summary": "Reminiscence therapy (RT) is a common non-pharmacological intervention in dementia care. Recent technology-mediated interventions have largely focused on people with dementia through solutions that replace human facilitators with conversational agents. However, the relational work of facilitation is...",
+    "url": "http://arxiv.org/abs/2602.17083v1",
+    "source": "arXiv",
+    "authors": "Celeste Seah, Yoke Chuan Lee, Jung-Joo Lee",
+    "date": "2026-02-19T05:05:14.000Z",
+    "priority": 1
+  },
+  {
+    "title": "Multi-Objective Alignment of Language Models for Personalized Psychotherapy",
+    "summary": "Mental health disorders affect over 1 billion people worldwide, yet access to care remains limited by workforce shortages and cost constraints. While AI systems show therapeutic promise, current alignment approaches optimize objectives independently, failing to balance patient preferences with clini...",
+    "url": "http://arxiv.org/abs/2602.16053v1",
+    "source": "arXiv",
+    "authors": "Mehrab Beikzadeh, Yasaman Asadollah Salmanpour, Ashima Suvarna",
+    "date": "2026-02-17T22:08:14.000Z",
+    "priority": 1
+  },
+  {
+    "title": "Exploring a Multimodal Chatbot as a Facilitator in Therapeutic Art Activity",
+    "summary": "Therapeutic art activities, such as expressive drawing and painting, require the synergy between creative visual production and interactive dialogue. Recent advancements in Multimodal Large Language Models (MLLMs) have expanded the capacity of computing systems to interpret both textual and visual d...",
+    "url": "http://arxiv.org/abs/2602.14183v1",
+    "source": "arXiv",
+    "authors": "Le Lin, Zihao Zhu, Rainbow Tin Hung Ho",
+    "date": "2026-02-15T15:14:27.000Z",
+    "priority": 1
+  },
+  {
+    "title": "ALMo: Interactive Aim-Limit-Defined, Multi-Objective System for Personalized High-Dose-Rate Brachytherapy Treatment Planning and Visualization for Cervical Cancer",
+    "summary": "In complex clinical decision-making, clinicians must often track a variety of competing metrics defined by aim (ideal) and limit (strict) thresholds. Sifting through these high-dimensional tradeoffs to infer the optimal patient-specific strategy is cognitively demanding and historically prone to var...",
+    "url": "http://arxiv.org/abs/2602.13666v1",
+    "source": "arXiv",
+    "authors": "Edward Chen, Natalie Dullerud, Pang Wei Koh",
+    "date": "2026-02-14T08:24:38.000Z",
+    "priority": 1
+  },
+  {
+    "title": "MentalBench: A Benchmark for Evaluating Psychiatric Diagnostic Capability of Large Language Models",
+    "summary": "We introduce MentalBench, a benchmark for evaluating psychiatric diagnostic decision-making in large language models (LLMs). Existing mental health benchmarks largely rely on social media data, limiting their ability to assess DSM-grounded diagnostic judgments. At the core of MentalBench is MentalKG...",
+    "url": "http://arxiv.org/abs/2602.12871v1",
+    "source": "arXiv",
+    "authors": "Hoyun Song, Migyeong Kang, Jisu Shin",
+    "date": "2026-02-13T12:21:33.000Z",
+    "priority": 1
+  },
+  {
+    "title": "Ask HN: AI Depression",
+    "summary": "Hi,<p>Throw-away account because my original one is easily identifiable.<p>Does any starts to feel depressed about AI push and hype? I&#x27;m around ~45 and have been happily hacking and delivering st",
+    "url": "https://news.ycombinator.com/item?id=47001833",
+    "source": "Hacker News",
+    "date": "2026-02-13T12:12:59.000Z",
+    "priority": 1,
+    "points": 55,
+    "comments": 28
+  },
+  {
+    "title": "Listen Labs raises $69M after viral billboard hiring stunt to scale AI customer interviews",
+    "summary": "Alfred Wahlforss was running out of options. His startup, Listen Labs, needed to hire over 100 engineers, but competing against Mark Zuckerberg&#x27;s $100 million offers seemed impossible. So he spen...",
+    "url": "https://venturebeat.com/technology/listen-labs-raises-usd69m-after-viral-billboard-hiring-stunt-to-scale-ai",
+    "source": "VentureBeat AI",
+    "date": "2026-01-16T14:01:00.000Z",
+    "priority": 1
+  },
+  {
+    "title": "Chatbots could be harmful for teens' mental health and social development",
+    "summary": "",
+    "url": "https://www.npr.org/2025/12/29/nx-s1-5646633/teens-ai-chatbot-sex-violence-mental-health",
+    "source": "Hacker News",
+    "date": "2026-01-03T18:06:21.000Z",
+    "priority": 1,
+    "points": 23,
+    "comments": 2
+  },
+  {
+    "title": "Ask HN: How are Markov chains so different from tiny LLMs?",
+    "summary": "I polished a Markov chain generator and trained it on an article by Uri Alon and al (<a href=\"https:&#x2F;&#x2F;pmc.ncbi.nlm.nih.gov&#x2F;articles&#x2F;PMC7963340&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x",
+    "url": "https://news.ycombinator.com/item?id=45958004",
+    "source": "Hacker News",
+    "date": "2025-11-17T20:36:50.000Z",
+    "priority": 1,
+    "points": 204,
+    "comments": 189
+  },
+  {
+    "title": "Show HN: I built a cloud on my own ASN w real 1:1 compute to fight the cartels",
+    "summary": "Sup HN I&#x27;m MX, a solo founder building Infuze Cloud, launching as a beta today.\nI started this project because I was tired of a long list of reasons why the cartels are ridiculous that I shall no",
+    "url": "https://infuze.cloud",
+    "source": "Hacker News",
+    "date": "2025-06-25T23:58:59.000Z",
+    "priority": 1,
+    "points": 11,
+    "comments": 14
+  },
+  {
+    "title": "Launch HN: Osmind (YC S20) – software for better mental health therapies",
+    "summary": "Hi HN! We are Lucia and Jimmy, co-founders at Osmind (<a href=\"https:&#x2F;&#x2F;www.osmind.org&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.osmind.org&#x2F;</a>). We build software that helps mental h",
+    "url": "https://news.ycombinator.com/item?id=24777360",
+    "source": "Hacker News",
+    "date": "2020-10-14T15:08:28.000Z",
+    "priority": 1,
+    "points": 122,
+    "comments": 41
+  },
+  {
+    "title": "Who Deserves Your Pearls?",
+    "summary": "Personal Perspective: \"Don't cast your pearls before swine\" is ancient wisdom for today. Knowing when and with whom to share your \"pearls\" is important for mental health....",
+    "url": "https://www.psychologytoday.com/us/blog/stonewall-strong/202602/who-deserves-your-pearls",
+    "source": "Psychology Today",
+    "date": "2026-02-20T21:16:57.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Resilience and Reconstruction: What Now?",
+    "summary": "Armenia's integration of displaced persons from Nagorno-Karabakh (Artsakh) serves as a contemporary case study of psychological impact and social dynamics on refugees....",
+    "url": "https://www.psychologytoday.com/us/blog/view-from-the-front-line/202602/resilience-and-reconstruction-what-now",
+    "source": "Psychology Today",
+    "date": "2026-02-20T21:15:59.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Star Trek and the Psyche",
+    "summary": "Star Trek’s creator built four psychological functions into his show and called them three. So did Plato’s scholars. Here's what keeps getting lost....",
+    "url": "https://www.psychologytoday.com/us/blog/platonic-psychology/202602/star-trek-and-the-psyche",
+    "source": "Psychology Today",
+    "date": "2026-02-20T20:58:03.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Who Is Your Teen Talking To?",
+    "summary": "Teens are using AI companions for emotional support. Learn why adolescents are at risk for this false intimacy and what parents can do to protect them from it....",
+    "url": "https://www.psychologytoday.com/us/blog/parenting-with-perspective/202602/who-is-your-teen-talking-to",
+    "source": "Psychology Today",
+    "date": "2026-02-20T18:55:41.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Quintessential Secrets of Psychotherapy",
+    "summary": "What is psychotherapy and how does it really work?...",
+    "url": "https://www.psychologytoday.com/us/blog/evil-deeds/202602/quintessential-secrets-of-psychotherapy",
+    "source": "Psychology Today",
+    "date": "2026-02-20T18:15:55.000Z",
+    "priority": 0
+  },
+  {
+    "title": "A Positive Paw Report",
+    "summary": "Dogs have been linked to both psychological and physical health benefits. Here are some reasons why more people should consider a dog today....",
+    "url": "https://www.psychologytoday.com/us/blog/consumer-psychology/202602/a-positive-paw-report",
+    "source": "Psychology Today",
+    "date": "2026-02-20T16:46:51.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Fine-Grained Uncertainty Quantification for Long-Form Language Model Outputs: A Comparative Study",
+    "summary": "Uncertainty quantification has emerged as an effective approach to closed-book hallucination detection for LLMs, but existing methods are largely designed for short-form outputs and do not generalize well to long-form generation. We introduce a taxonomy for fine-grained uncertainty quantification in...",
+    "url": "http://arxiv.org/abs/2602.17431v1",
+    "source": "arXiv",
+    "authors": "Dylan Bouchard, Mohit Singh Chauhan, Viren Bajaj",
+    "date": "2026-02-19T15:02:29.000Z",
+    "priority": 0
+  },
+  {
+    "title": "The Role of the Availability Heuristic in Multiple-Choice Answering Behaviour",
+    "summary": "When students are unsure of the correct answer to a multiple-choice question (MCQ), guessing is common practice. The availability heuristic, proposed by A. Tversky and D. Kahneman in 1973, suggests that the ease with which relevant instances come to mind, typically operationalised by the mere freque...",
+    "url": "http://arxiv.org/abs/2602.17377v1",
+    "source": "arXiv",
+    "authors": "Leonidas Zotos, Hedderik van Rijn, Malvina Nissim",
+    "date": "2026-02-19T13:58:48.000Z",
+    "priority": 0
+  },
+  {
+    "title": "The Download: autonomous narco submarines, and virtue signaling chatbots",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How uncrewed narco subs could transform the Colomb...",
+    "url": "https://www.technologyreview.com/2026/02/19/1133339/the-download-autonomous-narco-submarines-and-virtue-signaling-chatbots/",
+    "source": "MIT Technology Review",
+    "date": "2026-02-19T13:10:00.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Decoding the Human Factor: High Fidelity Behavioral Prediction for Strategic Foresight",
+    "summary": "Predicting human decision-making in high-stakes environments remains a central challenge for artificial intelligence. While large language models (LLMs) demonstrate strong general reasoning, they often struggle to generate consistent, individual-specific behavior, particularly when accurate predicti...",
+    "url": "http://arxiv.org/abs/2602.17222v1",
+    "source": "arXiv",
+    "authors": "Ben Yellin, Ehud Ezra, Mark Foreman",
+    "date": "2026-02-19T10:13:17.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Projective Psychological Assessment of Large Multimodal Models Using Thematic Apperception Tests",
+    "summary": "Thematic Apperception Test (TAT) is a psychometrically grounded, multidimensional assessment framework that systematically differentiates between cognitive-representational and affective-relational components of personality-like functioning. This test is a projective psychological framework designed...",
+    "url": "http://arxiv.org/abs/2602.17108v1",
+    "source": "arXiv",
+    "authors": "Anton Dzega, Aviad Elyashar, Ortal Slobodin",
+    "date": "2026-02-19T06:08:33.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Large Language Models Persuade Without Planning Theory of Mind",
+    "summary": "A growing body of work attempts to evaluate the theory of mind (ToM) abilities of humans and large language models (LLMs) using static, non-interactive question-and-answer benchmarks. However, theoretical work in the field suggests that first-personal interaction is a crucial part of ToM and that su...",
+    "url": "http://arxiv.org/abs/2602.17045v1",
+    "source": "arXiv",
+    "authors": "Jared Moore, Rasmus Overmark, Ned Cooper",
+    "date": "2026-02-19T03:31:31.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Eigenmood Space: Uncertainty-Aware Spectral Graph Analysis of Psychological Patterns in Classical Persian Poetry",
+    "summary": "Classical Persian poetry is a historically sustained archive in which affective life is expressed through metaphor, intertextual convention, and rhetorical indirection. These properties make close reading indispensable while limiting reproducible comparison at scale. We present an uncertainty-aware ...",
+    "url": "http://arxiv.org/abs/2602.16959v1",
+    "source": "arXiv",
+    "authors": "Kourosh Shahnazari, Seyed Moein Ayyoubzadeh, Mohammadali Keshtparvar",
+    "date": "2026-02-18T23:53:07.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Language Statistics and False Belief Reasoning: Evidence from 41 Open-Weight LMs",
+    "summary": "Research on mental state reasoning in language models (LMs) has the potential to inform theories of human social cognition--such as the theory that mental state reasoning emerges in part from language exposure--and our understanding of LMs themselves. Yet much published work on LMs relies on a relat...",
+    "url": "http://arxiv.org/abs/2602.16085v1",
+    "source": "arXiv",
+    "authors": "Sean Trott, Samuel Taylor, Cameron Jones",
+    "date": "2026-02-17T23:20:08.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Towards Expectation Detection in Language: A Case Study on Treatment Expectations in Reddit",
+    "summary": "Patients' expectations towards their treatment have a substantial effect on the treatments' success. While primarily studied in clinical settings, online patient platforms like medical subreddits may hold complementary insights: treatment expectations that patients feel unnecessary or uncomfortable ...",
+    "url": "http://arxiv.org/abs/2602.15504v1",
+    "source": "arXiv",
+    "authors": "Aswathy Velutharambath, Amelie Wührl",
+    "date": "2026-02-17T11:21:40.000Z",
+    "priority": 0
+  },
+  {
+    "title": "MAC-AMP: A Closed-Loop Multi-Agent Collaboration System for Multi-Objective Antimicrobial Peptide Design",
+    "summary": "To address the global health threat of antimicrobial resistance, antimicrobial peptides (AMP) are being explored for their potent and promising ability to fight resistant pathogens. While artificial intelligence (AI) is being employed to advance AMP discovery and design, most AMP design models strug...",
+    "url": "http://arxiv.org/abs/2602.14926v1",
+    "source": "arXiv",
+    "authors": "Gen Zhou, Sugitha Janarthanan, Lianghong Chen",
+    "date": "2026-02-16T17:01:47.000Z",
+    "priority": 0
+  },
+  {
+    "title": "More than Decision Support: Exploring Patients' Longitudinal Usage of Large Language Models in Real-World Healthcare-Seeking Journeys",
+    "summary": "Large language models (LLMs) have been increasingly adopted to support patients' healthcare-seeking in recent years. While prior patient-centered studies have examined the capabilities and experience of LLM-based tools in specific health-related tasks such as information-seeking, diagnosis, or decis...",
+    "url": "http://arxiv.org/abs/2602.14733v1",
+    "source": "arXiv",
+    "authors": "Yancheng Cao, Yishu Ji, Chris Yue Fu",
+    "date": "2026-02-16T13:24:35.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Chain-of-Thought Reasoning with Large Language Models for Clinical Alzheimer's Disease Assessment and Diagnosis",
+    "summary": "Alzheimer's disease (AD) has become a prevalent neurodegenerative disease worldwide. Traditional diagnosis still relies heavily on medical imaging and clinical assessment by physicians, which is often time-consuming and resource-intensive in terms of both human expertise and healthcare resources. In...",
+    "url": "http://arxiv.org/abs/2602.13979v1",
+    "source": "arXiv",
+    "authors": "Tongze Zhang, Jun-En Ding, Melik Ozolcer",
+    "date": "2026-02-15T03:56:24.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Beyond Words: Evaluating and Bridging Epistemic Divergence in User-Agent Interaction via Theory of Mind",
+    "summary": "Large Language Models (LLMs) have developed rapidly and are widely applied to both general-purpose and professional tasks to assist human users. However, they still struggle to comprehend and respond to the true user needs when intentions and instructions are imprecisely conveyed, leading to a diver...",
+    "url": "http://arxiv.org/abs/2602.13832v1",
+    "source": "arXiv",
+    "authors": "Minyuan Ruan, Ziyue Wang, Kaiming Liu",
+    "date": "2026-02-14T16:01:59.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Anthropomorphism on Risk Perception: The Role of Trust and Domain Knowledge in Decision-Support AI",
+    "summary": "Anthropomorphic design is routinely used to make conversational agents more approachable and engaging. Yet its influence on users' perceptions remains poorly understood. Drawing on psychological theories, we propose that anthropomorphism influences risk perception via two complementary forms of trus...",
+    "url": "http://arxiv.org/abs/2602.13625v1",
+    "source": "arXiv",
+    "authors": "Manuele Reani, Xiangyang He, Zuolan Bao",
+    "date": "2026-02-14T06:30:13.000Z",
+    "priority": 0
+  },
+  {
+    "title": "MoltNet: Understanding Social Behavior of AI Agents in the Agent-Native MoltBook",
+    "summary": "Large-scale communities of AI agents are becoming increasingly prevalent, creating new environments for agent-agent social interaction. Prior work has examined multi-agent behavior primarily in controlled or small-scale settings, limiting our understanding of emergent social dynamics at scale. The r...",
+    "url": "http://arxiv.org/abs/2602.13458v1",
+    "source": "arXiv",
+    "authors": "Yi Feng, Chen Huang, Zhibo Man",
+    "date": "2026-02-13T21:03:59.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Exploring a New Competency Modeling Process with Large Language Models",
+    "summary": "Competency modeling is widely used in human resource management to select, develop, and evaluate talent. However, traditional expert-driven approaches rely heavily on manual analysis of large volumes of interview transcripts, making them costly and prone to randomness, ambiguity, and limited reprodu...",
+    "url": "http://arxiv.org/abs/2602.13084v1",
+    "source": "arXiv",
+    "authors": "Silin Du, Manqing Xin, Raymond Jia Wang",
+    "date": "2026-02-13T16:46:51.000Z",
+    "priority": 0
+  },
+  {
+    "title": "TRACE: Temporal Reasoning via Agentic Context Evolution for Streaming Electronic Health Records (EHRs)",
+    "summary": "Large Language Models (LLMs) encode extensive medical knowledge but struggle to apply it reliably to longitudinal patient trajectories, where evolving clinical states, irregular timing, and heterogeneous events degrade performance over time. Existing adaptation strategies rely on fine-tuning or retr...",
+    "url": "http://arxiv.org/abs/2602.12833v1",
+    "source": "arXiv",
+    "authors": "Zhan Qu, Michael Färber",
+    "date": "2026-02-13T11:39:19.000Z",
+    "priority": 0
+  },
+  {
+    "title": "GRAIL: Geometry-Aware Retrieval-Augmented Inference with LLMs over Hyperbolic Representations of Patient Trajectories",
+    "summary": "Predicting future clinical events from longitudinal electronic health records (EHRs) is challenging due to sparse multi-type clinical events, hierarchical medical vocabularies, and the tendency of large language models (LLMs) to hallucinate when reasoning over long structured histories. We study nex...",
+    "url": "http://arxiv.org/abs/2602.12828v1",
+    "source": "arXiv",
+    "authors": "Zhan Qu, Michael Färber",
+    "date": "2026-02-13T11:30:37.000Z",
+    "priority": 0
+  },
+  {
+    "title": "The Configuration of Space: Probing the Way Social Interaction and Perception are Affected by Task-Specific Spatial Representations in Online Video Communication",
+    "summary": "Humans live and act in 3D space, but often work and communicate on 2D surfaces. The prevalence of online communication on 2D screens raises the issue of whether human spatial configuration affects our capabilities, social perception, and behaviors when interacting with others in 2D video chat. How d...",
+    "url": "http://arxiv.org/abs/2602.12771v1",
+    "source": "arXiv",
+    "authors": "Yihuan Chen, Kexue Fu, Qianyi Chen",
+    "date": "2026-02-13T09:57:22.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Social, Spatial, and Self-Presence as Predictors of Basic Psychological Need Satisfaction in Social Virtual Reality",
+    "summary": "Extensive research has examined presence and basic psychological needs (drawing on Self-Determination Theory) in digital media. While prior work offers hints of potential connections, we lack a systematic account of whether and how distinct presence dimensions map onto the basic needs of autonomy, c...",
+    "url": "http://arxiv.org/abs/2602.12764v1",
+    "source": "arXiv",
+    "authors": "Qijia Chen, Andrea Bellucci, Giulio Jacucci",
+    "date": "2026-02-13T09:47:34.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Discovering Semantic Latent Structures in Psychological Scales: A Response-Free Pathway to Efficient Simplification",
+    "summary": "Psychological scale refinement traditionally relies on response-based methods such as factor analysis, item response theory, and network psychometrics to optimize item composition. Although rigorous, these approaches require large samples and may be constrained by data availability and cross-cultura...",
+    "url": "http://arxiv.org/abs/2602.12575v1",
+    "source": "arXiv",
+    "authors": "Bo Wang, Yuxuan Zhang, Yueqin Hu",
+    "date": "2026-02-13T03:37:15.000Z",
+    "priority": 0
+  },
+  {
+    "title": "GatheringSense: AI-Generated Imagery and Embodied Experiences for Understanding Literati Gatherings",
+    "summary": "Chinese literati gatherings (Wenren Yaji), as a situated form of Chinese traditional culture, remain underexplored in depth. Although generative AI supports powerful multimodal generation, current cultural applications largely emphasize aesthetic reproduction and struggle to convey the deeper meanin...",
+    "url": "http://arxiv.org/abs/2602.12565v1",
+    "source": "arXiv",
+    "authors": "You Zhou, Bingyuan Wang, Hongcheng Guo",
+    "date": "2026-02-13T03:24:27.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Not a Silver Bullet for Loneliness: How Attachment and Age Shape Intimacy with AI Companions",
+    "summary": "Artificial intelligence (AI) companions are increasingly promoted as solutions for loneliness, often overlooking how personal dispositions and life-stage conditions shape artificial intimacy. Because intimacy is a primary coping mechanism for loneliness that varies by attachment style and age, we ex...",
+    "url": "http://arxiv.org/abs/2602.12476v1",
+    "source": "arXiv",
+    "authors": "Raffaele Ciriello, Uri Gal, Ofir Turel",
+    "date": "2026-02-12T23:21:16.000Z",
+    "priority": 0
+  },
+  {
+    "title": "GPT-4o Lacks Core Features of Theory of Mind",
+    "summary": "Do Large Language Models (LLMs) possess a Theory of Mind (ToM)? Research into this question has focused on evaluating LLMs against benchmarks and found success across a range of social tasks. However, these evaluations do not test for the actual representations posited by ToM: namely, a causal model...",
+    "url": "http://arxiv.org/abs/2602.12150v2",
+    "source": "arXiv",
+    "authors": "John Muchovej, Amanda Royka, Shane Lee",
+    "date": "2026-02-12T16:33:58.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Thinking with Drafting: Optical Decompression via Logical Reconstruction",
+    "summary": "Existing multimodal large language models have achieved high-fidelity visual perception and exploratory visual generation. However, a precision paradox persists in complex reasoning tasks: optical perception systems transcribe symbols without capturing logical topology, while pixel-based generative ...",
+    "url": "http://arxiv.org/abs/2602.11731v1",
+    "source": "arXiv",
+    "authors": "Jingxuan Wei, Honghao He, Caijun Jia",
+    "date": "2026-02-12T08:54:02.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Benchmark Health Index: A Systematic Framework for Benchmarking the Benchmarks of LLMs",
+    "summary": "Large Language Models (LLMs) are advancing rapidly, yet the benchmarks used to measure this progress are becoming increasingly unreliable. Score inflation and selective reporting have eroded the authority of standard benchmarks, leaving the community uncertain about which evaluation results remain t...",
+    "url": "http://arxiv.org/abs/2602.11674v1",
+    "source": "arXiv",
+    "authors": "Longyuan Zhu, Hairan Hua, Linlin Miao",
+    "date": "2026-02-12T07:47:16.000Z",
+    "priority": 0
+  },
+  {
+    "title": "ADRD-Bench: A Preliminary LLM Benchmark for Alzheimer's Disease and Related Dementias",
+    "summary": "Large language models (LLMs) have shown great potential for healthcare applications. However, existing evaluation benchmarks provide minimal coverage of Alzheimer's Disease and Related Dementias (ADRD). To address this gap, we introduce ADRD-Bench, the first ADRD-specific benchmark dataset designed ...",
+    "url": "http://arxiv.org/abs/2602.11460v1",
+    "source": "arXiv",
+    "authors": "Guangxin Zhao, Jiahao Zheng, Malaz Boustani",
+    "date": "2026-02-12T00:38:21.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Show HN: I've been using AI to analyze every supplement on the market",
+    "summary": "Hey HN! This has been my project for a few years now. I recently brought it back to life after taking a pause to focus on my studies.<p>My goal with this project is to separate fluff from science when",
+    "url": "https://pillser.com/",
+    "source": "Hacker News",
+    "date": "2026-01-22T14:09:29.000Z",
+    "priority": 0,
+    "points": 94,
+    "comments": 47
+  },
+  {
+    "title": "Claude Code costs up to $200 a month. Goose does the same thing for free.",
+    "summary": "The artificial intelligence coding revolution comes with a catch: it&#x27;s expensive.Claude Code, Anthropic&#x27;s terminal-based AI agent that can write, debug, and deploy code autonomously, has cap...",
+    "url": "https://venturebeat.com/infrastructure/claude-code-costs-up-to-usd200-a-month-goose-does-the-same-thing-for-free",
+    "source": "VentureBeat AI",
+    "date": "2026-01-19T14:00:00.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Salesforce rolls out new Slackbot AI agent as it battles Microsoft and Google in workplace AI",
+    "summary": "Salesforce on Tuesday launched an entirely rebuilt version of Slackbot, the company&#x27;s workplace assistant, transforming it from a simple notification tool into what executives describe as a fully...",
+    "url": "https://venturebeat.com/technology/salesforce-rolls-out-new-slackbot-ai-agent-as-it-battles-microsoft-and",
+    "source": "VentureBeat AI",
+    "date": "2026-01-13T13:00:00.000Z",
+    "priority": 0
+  },
+  {
+    "title": "Anthropic launches Cowork, a Claude Desktop agent that works in your files — no coding required",
+    "summary": "Anthropic released Cowork on Monday, a new AI agent capability that extends the power of its wildly successful Claude Code tool to non-technical users — and according to company insiders, the team bui...",
+    "url": "https://venturebeat.com/technology/anthropic-launches-cowork-a-claude-desktop-agent-that-works-in-your-files-no",
+    "source": "VentureBeat AI",
+    "date": "2026-01-12T11:30:00.000Z",
+    "priority": 0
+  },
+  {
+    "title": "The creator of Claude Code just revealed his workflow, and developers are losing their minds",
+    "summary": "When the creator of the world&#x27;s most advanced coding agent speaks, Silicon Valley doesn&#x27;t just listen — it takes notes.For the past week, the engineering community has been dissecting a thre...",
+    "url": "https://venturebeat.com/technology/the-creator-of-claude-code-just-revealed-his-workflow-and-developers-are",
+    "source": "VentureBeat AI",
+    "date": "2026-01-05T07:45:00.000Z",
+    "priority": 0
+  },
+  {
+    "title": "'If you aren't lying, you aren't flying.' Pilots hide mental health struggles",
+    "summary": "",
+    "url": "https://www.reuters.com/investigations/if-you-arent-lying-you-arent-flying-airline-pilots-hide-mental-health-struggles-2025-12-03/",
+    "source": "Hacker News",
+    "date": "2025-12-03T23:41:21.000Z",
+    "priority": 0,
+    "points": 39,
+    "comments": 32
+  }
+]
